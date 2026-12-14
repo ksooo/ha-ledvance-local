@@ -1,0 +1,243 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "reauth_successful": "The new password works.",
+      "wrong_account": "That password belongs to a different account."
+    },
+    "error": {
+      "cannot_connect": "The Ledvance cloud cannot be reached.",
+      "invalid_auth": "E-mail address or password is wrong.",
+      "unknown": "The Ledvance cloud gave an unexpected answer."
+    },
+    "step": {
+      "reauth_confirm": {
+        "data": {
+          "password": "Password"
+        },
+        "description": "The Ledvance cloud no longer accepts the password of {email}."
+      },
+      "user": {
+        "data": {
+          "email": "E-mail address",
+          "password": "Password",
+          "region": "Region"
+        },
+        "data_description": {
+          "email": "The account you use in the LEDVANCE app.",
+          "region": "Where the account was created."
+        },
+        "description": "The cloud is only asked for the devices and their keys. Devices are controlled locally."
+      }
+    }
+  },
+  "entity": {
+    "light": {
+      "light": {
+        "state_attributes": {
+          "effect": {
+            "state": {
+              "a_style": "A style",
+              "beautiful": "Beautiful",
+              "birthday": "Birthday",
+              "christmas": "Christmas",
+              "colorful": "Colorful",
+              "dazzling": "Dazzling",
+              "dream": "Dream",
+              "f_style": "F style",
+              "forest": "Forest",
+              "gorgeous": "Gorgeous",
+              "halloween": "Halloween",
+              "leisure": "Leisure",
+              "leisure_1": "Leisure 1",
+              "leisure_2": "Leisure 2",
+              "meeting": "Meeting",
+              "night": "Night",
+              "night_1": "Night 1",
+              "night_2": "Night 2",
+              "off": "Off",
+              "rainbow": "Rainbow",
+              "read": "Read",
+              "read_1": "Read 1",
+              "read_2": "Read 2",
+              "soft": "Soft",
+              "wedding_anniversary": "Wedding anniversary",
+              "working": "Working"
+            }
+          }
+        }
+      }
+    },
+    "number": {
+      "countdown": {
+        "name": "Countdown"
+      }
+    },
+    "select": {
+      "relay_status": {
+        "name": "Power-on behavior",
+        "state": {
+          "last": "Previous state",
+          "power_off": "Off",
+          "power_on": "On"
+        }
+      }
+    },
+    "sensor": {
+      "add_ele": {
+        "name": "Energy"
+      },
+      "cur_current": {
+        "name": "Current"
+      },
+      "cur_power": {
+        "name": "Power"
+      },
+      "cur_voltage": {
+        "name": "Voltage"
+      }
+    },
+    "switch": {
+      "child_lock": {
+        "name": "Child lock"
+      },
+      "do_not_disturb": {
+        "name": "Do not disturb"
+      },
+      "remote_switch": {
+        "name": "Remote control"
+      }
+    }
+  },
+  "options": {
+    "abort": {
+      "cannot_connect": "The Ledvance cloud cannot be reached.",
+      "invalid_auth": "E-mail address or password is wrong. Home Assistant asks for the new password.",
+      "unknown": "The Ledvance cloud gave an unexpected answer.",
+      "no_new_devices": "All devices of the account are set up.",
+      "no_devices": "No devices are set up."
+    },
+    "error": {
+      "cannot_connect": "The Ledvance cloud cannot be reached.",
+      "invalid_auth": "E-mail address or password is wrong.",
+      "unknown": "The Ledvance cloud gave an unexpected answer.",
+      "wrong_account": "That is a different account.",
+      "invalid_host": "Not a valid IP address.",
+      "device_exists": "This device is already set up.",
+      "invalid_key": "The device rejects the local key.",
+      "device_not_answering": "The device does not answer at this address."
+    },
+    "step": {
+      "init": {
+        "menu_options": {
+          "add_device": "Add new device",
+          "reconfigure": "Reconfigure existing device",
+          "cloud": "Manage cloud account"
+        }
+      },
+      "add_device": {
+        "title": "Add new device",
+        "menu_options": {
+          "add_cloud": "Device of the LEDVANCE account",
+          "add_manual": "Add device manually"
+        }
+      },
+      "add_cloud": {
+        "title": "Devices of the LEDVANCE account",
+        "description": "Devices of the account that are not set up yet. LEDVANCE tells the account about the login that fetched them.",
+        "data": {
+          "devices": "Devices"
+        }
+      },
+      "add_manual": {
+        "title": "Add device manually",
+        "description": "The device is asked for its data points, so it must be switched on and reachable.",
+        "data": {
+          "device_id": "Device ID",
+          "name": "Name",
+          "host": "IP address",
+          "local_key": "Local key",
+          "protocol": "Protocol version"
+        },
+        "data_description": {
+          "device_id": "For example from localtuya or from another Tuya tool.",
+          "protocol": "Automatic tries every version."
+        }
+      },
+      "name_device": {
+        "title": "{device}",
+        "description": "Name and area of the device.",
+        "data": {
+          "name": "Name",
+          "area_id": "Area"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure existing device",
+        "data": {
+          "device": "Device"
+        }
+      },
+      "device": {
+        "title": "{device}",
+        "data": {
+          "host": "IP address",
+          "protocol": "Protocol version",
+          "local_key": "Local key"
+        },
+        "data_description": {
+          "host": "Needed only for devices that do not announce themselves.",
+          "protocol": "Automatic tries every version.",
+          "local_key": "Changes when the device is paired again in the app."
+        }
+      },
+      "entities": {
+        "title": "{device}: data points",
+        "description": "Entity type per data point. Automatic decides by the data point's type and leaves out countdown, remote control and do not disturb; the lamp's own data points always belong to the light."
+      },
+      "cloud": {
+        "title": "Manage cloud account",
+        "description": "The cloud is used to set up devices and to fetch a new local key when a device rejects its key. LEDVANCE tells the account about every login.",
+        "data": {
+          "email": "E-mail address",
+          "password": "Password",
+          "region": "Region",
+          "cloud_disabled": "Do not use the cloud"
+        },
+        "data_description": {
+          "cloud_disabled": "Devices are then added by hand, and a new local key is entered under the device."
+        }
+      }
+    }
+  },
+  "selector": {
+    "region": {
+      "options": {
+        "cn": "China",
+        "eu": "Europe",
+        "in": "India",
+        "us": "Americas"
+      }
+    },
+    "protocol": {
+      "options": {
+        "auto": "Automatic",
+        "3_1": "3.1",
+        "3_3": "3.3",
+        "3_4": "3.4",
+        "3_5": "3.5"
+      }
+    },
+    "entity_type": {
+      "options": {
+        "auto": "Automatic",
+        "none": "No entity",
+        "switch": "Switch",
+        "binary_sensor": "Binary sensor",
+        "number": "Number",
+        "sensor": "Sensor",
+        "select": "Select"
+      }
+    }
+  }
+}

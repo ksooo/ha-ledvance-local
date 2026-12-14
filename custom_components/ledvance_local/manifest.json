@@ -1,0 +1,19 @@
+{
+  "domain": "ledvance_local",
+  "name": "Ledvance Local",
+  "after_dependencies": ["dhcp"],
+  "codeowners": ["@ksooo"],
+  "config_flow": true,
+  "dhcp": [
+    {
+      "registered_devices": true
+    }
+  ],
+  "documentation": "https://github.com/ksooo/ha-ledvance-local",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/ksooo/ha-ledvance-local/issues",
+  "loggers": ["custom_components.ledvance_local", "tinytuya"],
+  "requirements": ["tinytuya==1.22.0"],
+  "version": "0.1.0"
+}
